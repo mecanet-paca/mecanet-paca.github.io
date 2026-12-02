@@ -117,8 +117,10 @@ To update a library (manually, e.g. when Dependabot or a release note calls for 
 
 ## Visual identity (MECANET logo, Canceropôle PACA colours)
 
-- Logo: purple `#31217C`, teal `#00748C`, pink `#F14C80`, yellow `#FEB400`. Temporary PNGs in `assets/img/`
-  (`mecanet-wordmark` for the navbar, `mecanet-lockup` for the home page, each with a `-dark` version); vector files will replace them.
+- Logo: purple `#31217C`, teal `#00748C`, pink `#F14C80`, yellow `#FEB400`. Final logo files (Dec 2026) in `assets/img/`
+  (`mecanet-wordmark` for the navbar, `mecanet-lockup` for the home page, each with a `-dark` version), made from the
+  Canceropôle PNG. The dark versions are recoloured from it: bird and text `#ECEAF5`, ME/CA/NET highlights `#FEB400`;
+  the cell and arrows unchanged.
 - Pink and yellow are fills, borders and decoration only, never text on a light background.
 - Header and footer band: flat segments of the four logo colours.
 - Light theme: headings and primary accents `#31217C`, links and secondary accents `#00748C`, body `#2A2745`,
