@@ -51,7 +51,8 @@ propose changes, then stop.
   `marseille`/`nice`/`soon`, `mx-domain`, `mx-person`, `mx-avatar`, `mx-list-plain`, `mx-callout`,
   `mx-btn-primary`/`mx-btn-secondary`, `mx-form-frame`, `mx-note`). Reuse these before adding new ones; colours go
   through the `--global-*` variables so dark mode keeps working.
-- Pages in `_pages/`: `about.md` (home, `permalink: /`), `instruments.md`, `expertise.md`, `news.md`, `people.md`,
+- Pages in `_pages/`: `about.md` (home, `permalink: /`), `instruments.md`, `expertise.md`, `news.md`,
+  `people.md` (coordination, expert committee, steering committee (COPIL), partner institutes, references),
   `contact.md` (nav_order 1–5), `legal.md` (not in nav, linked from `footer_text`), `404.md`.
 - French pages in `_pages/fr/`, same file names, French permalinks: `/fr/`, `/fr/instruments/`, `/fr/expertise/`,
   `/fr/actualites/`, `/fr/equipe/`, `/fr/contact/`, `/fr/mentions-legales/`. `lang` comes from front-matter defaults in
@@ -69,7 +70,11 @@ propose changes, then stop.
   published collection documents, with hreflang alternates for pages sharing a `ref:` (x-default = English). Never
   edit it to add pages; new pages and `ref:` pairs are picked up automatically.
 - Data: `_data/instruments.yml` (domains → techniques with `sites`, `status: available|deploying|planned`, optional `equipment`),
-  `_data/people.yml`. News: one file per item in `_news/`.
+  `_data/people.yml` (`coordinators`, `engineer`; `expert_committee`, formerly "steering committee", names only;
+  `copil`, the steering committee (COPIL): `name`, `site`, optional `title`, `affiliation`, `url`, shown on the People
+  page grouped by `site` in the order Nice, Marseille, Montpellier, Canceropôle PACA, group labels `copil_group_*` in
+  `_data/i18n.yml`; `institutes`; `references`). Add an expert-committee or COPIL member only once they have formally
+  agreed to be listed, never as a placeholder. News: one file per item in `_news/`.
 - Pages are HTML blocks inside Markdown files. Markdown inside an HTML block is not processed (kramdown
   `parse_block_html` is off), so write HTML (`<b>`, `<a href>`) there, not `**` or `[]()`.
 - Internal links: use `{{ '/path/' | relative_url }}` in Liquid pages. Links in running text stay underlined (WCAG 1.4.1;

@@ -37,18 +37,38 @@ nav_order: 4
 </section>
 
 <section class="mx-section">
-  <h2>Steering committee</h2>
+  <h2>Expert committee</h2>
   <p class="mx-section-intro">
     Specialists of every technique in the portfolio. The committee reviews complex or interdisciplinary requests and guides how the
     portfolio evolves.
   </p>
-  {% if p.steering_committee.size > 0 %}
+  {% if p.expert_committee.size > 0 %}
     <ul class="mx-chips">
-      {% for m in p.steering_committee %}<li>{{ m }}</li>{% endfor %}
+      {% for m in p.expert_committee %}<li>{{ m }}</li>{% endfor %}
     </ul>
   {% else %}
     <p class="mx-note">Composition to be announced.</p>
   {% endif %}
+</section>
+
+<section class="mx-section">
+  <h2>Steering committee (COPIL)</h2>
+  {% comment %}TODO: one sentence on the COPIL's role (to be provided by Etienne).{% endcomment %}
+  {% assign t = site.data.i18n[page.lang] | default: site.data.i18n.en %}
+  {% assign copil_groups = 'Nice:copil_group_nice|Marseille:copil_group_marseille|Montpellier:copil_group_montpellier|Canceropôle PACA:copil_group_canceropole' | split: '|' %}
+  {% for g in copil_groups %}
+    {% assign g_parts = g | split: ':' %}
+    {% assign g_key = g_parts[1] %}
+    {% assign members = p.copil | where: 'site', g_parts[0] %}
+    {% if members.size > 0 %}
+      <h3 class="mx-subhead">{{ t[g_key] }}</h3>
+      <ul class="mx-list-plain">
+        {% for m in members %}
+          <li><b>{{ m.name }}</b>{% if m.title %} · {{ m.title }}{% endif %} · <a href="{{ m.url }}" target="_blank" rel="noopener">{{ m.affiliation }}</a></li>
+        {% endfor %}
+      </ul>
+    {% endif %}
+  {% endfor %}
 </section>
 
 <section class="mx-section">

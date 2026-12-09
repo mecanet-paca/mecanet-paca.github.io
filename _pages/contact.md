@@ -19,7 +19,7 @@ request_email: request.mecanet@inserm.fr
   <ol class="mx-steps">
     <li><b>Fill in the form or email us</b><span>Your question, your samples and the technique you have in mind, if any.</span></li>
     <li><b>Review within 2–5 working days</b><span>The project engineer reads every request and comes back to you.</span></li>
-    <li><b>Routing</b><span>Simple requests are routed within a week; complex ones are discussed by the steering committee (2–3 weeks).</span></li>
+    <li><b>Routing</b><span>Simple requests are routed within a week; complex ones are discussed by the expert committee (2–3 weeks).</span></li>
     <li><b>Start</b><span>You are put in touch with the expert team to plan the experiments and, if relevant, training.</span></li>
   </ol>
 </section>

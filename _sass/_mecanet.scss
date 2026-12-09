@@ -301,6 +301,12 @@ html[lang="fr"] .mx-lang-en {
   margin-bottom: 1.5rem;
 }
 
+// Sub-heading inside a section (e.g. COPIL members grouped by site on the People page)
+.mx-section h3.mx-subhead {
+  font-size: 1.05rem;
+  margin: 1.25rem 0 0.25rem;
+}
+
 // ---- Hub diagram (_includes/hub-diagram.liquid) ---------------------------------------
 .mx-hub {
   max-width: 720px;

@@ -23,7 +23,7 @@ request_email:
   <ol class="mx-steps">
     <li><b>Remplissez le formulaire ou écrivez-nous</b><span>Votre question, vos échantillons et la technique envisagée, le cas échéant.</span></li>
     <li><b>Examen sous 2 à 5 jours ouvrés</b><span>L'ingénieure de projet lit chaque demande et revient vers vous.</span></li>
-    <li><b>Orientation</b><span>Les demandes simples sont orientées sous une semaine ; les demandes complexes sont examinées par le comité de pilotage (2 à 3 semaines).</span></li>
+    <li><b>Orientation</b><span>Les demandes simples sont orientées sous une semaine ; les demandes complexes sont examinées par le comité d'experts (2 à 3 semaines).</span></li>
     <li><b>Démarrage</b><span>Nous vous mettons en relation avec l'équipe experte pour planifier les expériences et, si besoin, une formation.</span></li>
   </ol>
 </section>
