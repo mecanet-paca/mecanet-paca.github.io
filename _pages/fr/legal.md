@@ -37,7 +37,7 @@ Le formulaire de la page contact ne se charge qu'après un clic sur « Afficher
 
 - **Finalité :** traiter votre demande d'accès aux instruments ou à l'expertise, et produire des statistiques d'activité anonymes pour le financeur.
 - **Données collectées :** nom, institut ou laboratoire, adresse e-mail, type d'organisme, techniques ou expertises souhaitées, description de votre besoin, présence d'échantillons humains et, facultativement, le site souhaité et la façon dont vous avez connu MECANET.
-- **Destinataires :** l'équipe de coordination du projet et, pour les demandes complexes, le comité de pilotage.
+- **Destinataires :** l'équipe de coordination du projet et, pour les demandes complexes, le comité d'experts.
 - **Durée de conservation :** les données de demande identifiantes sont conservées jusqu'à la fin du projet (juin 2028), puis anonymisées. Les statistiques anonymisées sont conservées pour le compte rendu au Canceropôle PACA.
 - **Vos droits :** vous pouvez accéder à vos données, les rectifier ou les supprimer, ou vous opposer à leur traitement, en écrivant à [info.mecanet@inserm.fr](mailto:info.mecanet@inserm.fr). Vous pouvez également introduire une réclamation auprès de la CNIL (cnil.fr).
 

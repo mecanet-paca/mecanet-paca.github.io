@@ -31,9 +31,38 @@ engineer:
   affiliation: Single entry point for requests, coordination and training. Based at DyNaMo, Marseille.
   affiliation_fr: "Point d'entrée unique pour les demandes, coordination et formation. Basée à DyNaMo, Marseille."
 
-# Steering committee: add members here ("First Last") only once each person has agreed to be listed.
-# The repository history becomes public with the site, so do not commit unvalidated names, even temporarily.
-steering_committee: []
+# Expert committee (formerly "steering committee"): add members here ("First Last") only once each person has agreed
+# to be listed. The repository history becomes public with the site, so do not commit unvalidated names, even temporarily.
+expert_committee: []
+
+# Steering committee (COPIL). Add a member only once they have formally agreed to be listed:
+# the repository history is public, so never commit an unvalidated name, even temporarily.
+# url: team or institution page, linked from the affiliation.
+copil:
+  - name: Stéphane Rocchi
+    site: Nice
+    affiliation: C3M, Inserm U1065, Université Côte d'Azur
+    url: https://www.c3m-nice.fr/en/Teams/team-12/
+  - name: Sandy Giuliano
+    site: Nice
+    affiliation: IRCAN, Inserm U1081 / CNRS UMR 7284, Université Côte d'Azur
+    url: https://www.ircan.org/research/teams/gilles-pages/
+  - name: Jacques Nunès
+    site: Marseille
+    affiliation: CRCM, Inserm U1068 / CNRS UMR 7258, Institut Paoli-Calmettes, Aix-Marseille University
+    affiliation_fr: "CRCM, Inserm U1068 / CNRS UMR 7258, Institut Paoli-Calmettes, Aix-Marseille Université"
+    url: https://crcm-marseille.fr/en/ohio-department/immunity-and-cancer/
+  - name: Laura Picas
+    site: Montpellier
+    affiliation: IRIM, CNRS UMR 9004, University of Montpellier
+    affiliation_fr: "IRIM, CNRS UMR 9004, Université de Montpellier"
+    url: https://www.irim.cnrs.fr/en/quantitative-biology-of-membrane-traffic-and-pathogenesis/
+  - name: Aurélie Mangon
+    site: Canceropôle PACA
+    title: Scientific Project Manager
+    title_fr: "Chargée de mission scientifique"
+    affiliation: Canceropôle Provence-Alpes-Côte d'Azur
+    url: https://canceropole-paca.com/
 
 institutes:
   - name: DyNaMo

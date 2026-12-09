@@ -90,7 +90,7 @@ announcements:
   <ol class="mx-steps">
     <li><b>Soumettez votre demande</b><span>Décrivez votre question et vos échantillons via le formulaire en ligne.</span></li>
     <li><b>Nous l'examinons</b><span>L'ingénieure de projet analyse chaque demande sous 2 à 5 jours ouvrés.</span></li>
-    <li><b>Nous vous orientons</b><span>Votre demande est orientée vers l'expert et la technique adaptés, après avis du comité de pilotage pour les projets complexes.</span></li>
+    <li><b>Nous vous orientons</b><span>Votre demande est orientée vers l'expert et la technique adaptés, après avis du comité d'experts pour les projets complexes.</span></li>
     <li><b>Premières données</b><span>Les expériences démarrent avec l'équipe experte et donnent généralement de premières données en 1 à 3 mois, avec une formation vers l'autonomie.</span></li>
   </ol>
 </section>

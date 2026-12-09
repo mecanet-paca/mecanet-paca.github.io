@@ -89,7 +89,7 @@ announcements:
   <ol class="mx-steps">
     <li><b>Submit your request</b><span>Describe your question and samples through the online form.</span></li>
     <li><b>We review it</b><span>The project engineer analyses each request within 2–5 working days.</span></li>
-    <li><b>We connect you</b><span>You are routed to the right expert and technique, after steering-committee advice for complex projects.</span></li>
+    <li><b>We connect you</b><span>You are routed to the right expert and technique, after expert-committee advice for complex projects.</span></li>
     <li><b>First data</b><span>Experiments start with the expert team, usually yielding first data within 1–3 months, with training towards autonomy.</span></li>
   </ol>
 </section>

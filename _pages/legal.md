@@ -36,7 +36,7 @@ The form on the contact page loads only after you click "Show the request form";
 
 - **Purpose:** processing your request for access to instruments or expertise, and producing anonymous activity statistics for the funder.
 - **Data collected:** name, institute or laboratory, email, organisation type, the techniques or expertise you are interested in, the description of your needs, whether human samples are involved, and optionally your preferred site and how you heard about MECANET.
-- **Recipients:** the project coordination team and, for complex requests, the steering committee.
+- **Recipients:** the project coordination team and, for complex requests, the expert committee.
 - **Retention:** identifiable request data are kept until the end of the project (June 2028), then anonymised. Anonymised statistics are kept for reporting to Canceropôle PACA.
 - **Your rights:** you can access, correct or delete your data, or object to its processing, by writing to [info.mecanet@inserm.fr](mailto:info.mecanet@inserm.fr). You may also lodge a complaint with the CNIL (cnil.fr).
 

@@ -23,6 +23,11 @@ en:
   hub_centre: MECANET
   hub_teams: Research teams
   hub_providers: Technologies & experts
+  # People page, COPIL member groups (value of `site` in _data/people.yml copil)
+  copil_group_nice: Nice
+  copil_group_marseille: Marseille
+  copil_group_montpellier: Montpellier
+  copil_group_canceropole: Canceropôle PACA
   # month abbreviations for news dates (index 0 = January); English dates use strftime instead
   months: [Jan, Feb, Mar, Apr, May, Jun, Jul, Aug, Sep, Oct, Nov, Dec]
 
@@ -46,4 +51,8 @@ fr:
   hub_centre: MECANET
   hub_teams: Équipes de recherche
   hub_providers: Technologies et experts
+  copil_group_nice: Nice
+  copil_group_marseille: Marseille
+  copil_group_montpellier: Montpellier
+  copil_group_canceropole: Canceropôle PACA
   months: [janv., févr., mars, avr., mai, juin, juil., août, sept., oct., nov., déc.]
